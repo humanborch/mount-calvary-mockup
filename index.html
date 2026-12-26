@@ -202,6 +202,7 @@
       text-align: left;
       cursor: pointer;
       min-height: 44px;
+      flex-shrink: 0;
     }
     .brand-crest {
       width: 46px;
@@ -216,14 +217,16 @@
     .brand-title {
       font-family: Georgia, serif;
       font-weight: 700;
-      font-size: 19px;
+      font-size: 18px;
       color: var(--mc-navy);
-      line-height: 1.15;
+      line-height: 1.2;
+      white-space: nowrap;
     }
     .brand-sub {
-      font-size: 13px;
+      font-size: 12.5px;
       font-style: italic;
       color: var(--mc-muted);
+      white-space: nowrap;
     }
 
     .desktop-nav {
@@ -755,7 +758,7 @@
       .grid-2, .grid-3, .vol-tabs { grid-template-columns: 1fr; }
       .crest-card { grid-template-columns: 1fr; text-align: center; justify-items: center; }
       .hero-copy, .card-pad-lg { padding: 20px; }
-      .brand-title { font-size: 17px; }
+      .brand-title { font-size: 16px; white-space: normal; }
       .brand-sub { display: none; }
     }
 
